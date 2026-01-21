@@ -1,0 +1,8 @@
+{
+  "name": "Linkage-Shrinkage",
+  "description": "A high-fidelity Linktree clone with a robust customization engine, 'Color Scents' theme system, real-time preview, and comprehensive analytics dashboard.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
